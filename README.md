@@ -1,9 +1,28 @@
-# Procurando Tata
+# Procurando Tatá 🐾
 
-Jogo de navegador com os gatos Anakin e Alceu: Pela cidade, Labirinto dos ratos, Pet shop e Floresta encantada 3D.
+Uma aventura de plataforma em que **Anakin e Alceu** atravessam a cidade atrás de Tatá. O caminho passa pelas ruas, pelo labirinto dos ratos, pelo pet shop e por uma floresta encantada em 3D.
 
-Jogue em: https://emidionogueira1-wq.github.io/procurando-tata/
+## [▶ Jogar agora no navegador](https://emidionogueira1-wq.github.io/procurando-tata/)
 
-Controles: setas, OK/Enter/Espaço, X (bola de pelo), controle de videogame, controle remoto ou toque. F tela cheia, N som, M mapa.
+A versão pública é gratuita, não exige conta nem instalação e pode ser compartilhada pelo link acima. No celular, vire a tela para a horizontal e use os botões na tela.
 
-Créditos: three.js (MIT), ZzFX por Frank Force (MIT).
+### Como jogar
+
+1. Abra o jogo e escolha um dos gatos.
+2. Explore os cenários, salte entre as plataformas e encontre o caminho para a próxima fase.
+3. Use o mapa quando precisar se orientar. Na floresta, a bola de pelo é uma ação extra.
+
+| Ação | Teclado |
+| --- | --- |
+| Mover / navegar | Setas |
+| Confirmar ou pular | Enter ou Espaço, conforme a tela |
+| Bola de pelo | X |
+| Mapa | M |
+| Som | N |
+| Tela cheia | F |
+
+O jogo também oferece suporte a toque e controles de videogame compatíveis com o navegador.
+
+### Créditos
+
+Projeto de **Emídio Nogueira**. A versão pública usa [Three.js](https://threejs.org/) e [ZzFX](https://github.com/KilledByAPixel/ZzFX), ambos sob licença MIT.
