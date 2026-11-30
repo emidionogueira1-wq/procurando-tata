@@ -2,7 +2,12 @@
 
 Uma aventura de plataforma em que **Anakin e Alceu** atravessam a cidade atrás de Tatá. O caminho passa pelas ruas, pelo labirinto dos ratos, pelo pet shop e por uma floresta encantada em 3D.
 
-## [▶ Jogar agora no navegador](https://emidionogueira1-wq.github.io/procurando-tata/)
+## [▶ Jogar a campanha no navegador](https://emidionogueira1-wq.github.io/procurando-tata/campanha/historia.html)
+
+Comece pelo **Caderno da busca**, escolha Anakin ou Alceu e siga a história pelas ruas, pela Casa do Bigode, pelo depósito e pelos labirintos, até o reencontro na Floresta Encantada. O caderno guarda o progresso neste navegador.
+
+- [Aventuras livres da campanha](https://emidionogueira1-wq.github.io/procurando-tata/campanha/)
+- [Versão clássica original](https://emidionogueira1-wq.github.io/procurando-tata/)
 
 A versão pública é gratuita, não exige conta nem instalação e pode ser compartilhada pelo link acima. No celular, vire a tela para a horizontal e use os botões na tela.
 
